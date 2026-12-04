@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jash Millets Enterprise — Wholesome Millet Foods</title>
+  <meta name="description" content="Fresh millet batter, frozen millet chappathi and idlis, millet muesli, rava uppuma and millet chocolates from Jash Millets Enterprise." />
+  <link rel="icon" href="assets/logo-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- floating grains layer -->
+  <div class="grains" aria-hidden="true"></div>
+
+  <div class="announce">
+    <div class="announce__track">
+      <span>🌾 Freshly ground every morning</span><span>✦ Free delivery on orders above RM 80</span><span>🌾 No maida · No preservatives</span><span>✦ Sugar-free options available</span>
+      <span>🌾 Freshly ground every morning</span><span>✦ Free delivery on orders above RM 80</span><span>🌾 No maida · No preservatives</span><span>✦ Sugar-free options available</span>
+    </div>
+  </div>
+
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand">
+      <img src="assets/logo-mark.png" alt="Jash logo" />
+      <span>Jash <em>Millets</em></span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#products">Products</a>
+      <a href="#why">Why Millets</a>
+      <a href="#story">Our Story</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__actions">
+      <a href="#contact" class="btn btn--small">Order Now</a>
+      <button class="cart" aria-label="Cart"><svg viewBox="0 0 24 24"><path d="M6 6h15l-1.5 9h-12z M6 6 5 3H2 M9 20a1 1 0 1 0 0-.01 M18 20a1 1 0 1 0 0-.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><b id="cartCount">0</b></button>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__text">
+        <p class="eyebrow reveal">Wholesome · Traditional · Millet-made</p>
+        <h1 class="reveal">Good food, <span class="script">the millet way</span></h1>
+        <p class="lead reveal">Lorem ipsum dolor sit amet, consectetur adipiscing elit. From freshly ground idli batter to crunchy muesli — everyday favourites, made healthier with ancient grains.</p>
+        <div class="hero__cta reveal">
+          <a href="#products" class="btn">Shop Products</a>
+          <a href="#story" class="btn btn--ghost">Our Story</a>
+        </div>
+        <ul class="hero__stats reveal">
+          <li><b data-count="8">0</b><span>Millet products</span></li>
+          <li><b data-count="100" data-suffix="%">0</b><span>Natural</span></li>
+          <li><b data-count="5000" data-suffix="+">0</b><span>Happy homes</span></li>
+        </ul>
+      </div>
+      <div class="hero__art">
+        <div class="hero__ring"></div>
+        <img src="assets/logo-mark.png" class="hero__logo" alt="Jash Millets" />
+        <div class="chip chip--1">🌾 Gluten-free</div>
+        <div class="chip chip--2">💪 High fibre</div>
+        <div class="chip chip--3">🍯 Sugar-free options</div>
+      </div>
+      <div class="hero__wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,64 C240,120 480,0 720,48 C960,96 1200,16 1440,64 L1440,120 L0,120 Z"/></svg>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="cats">
+      <h2 class="section-title reveal"><span class="script">Match your</span> Millet with your Day</h2>
+      <div class="cats__grid">
+        <a href="#products" class="cat reveal" data-filter="breakfast"><i>🍳</i><span>Quick Breakfast</span></a>
+        <a href="#products" class="cat reveal" data-filter="frozen"><i>❄️</i><span>Frozen Ready</span></a>
+        <a href="#products" class="cat reveal" data-filter="batter"><i>🥣</i><span>Fresh Batters</span></a>
+        <a href="#products" class="cat reveal" data-filter="muesli"><i>🌾</i><span>Muesli</span></a>
+        <a href="#products" class="cat reveal" data-filter="treats"><i>🍫</i><span>Sweet Treats</span></a>
+        <a href="#products" class="cat reveal" data-filter="sugarfree"><i>💚</i><span>Sugar Free</span></a>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products" id="products">
+      <h2 class="section-title reveal"><span class="script">Our</span> Millet Kitchen</h2>
+      <p class="section-sub reveal">Lorem ipsum dolor sit amet — eight everyday staples, re-imagined with millets.</p>
+      <div class="filters reveal" id="filters">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="batter">Batters</button>
+        <button data-filter="frozen">Frozen</button>
+        <button data-filter="muesli">Muesli</button>
+        <button data-filter="breakfast">Breakfast</button>
+        <button data-filter="treats">Treats</button>
+      </div>
+      <div class="grid" id="productGrid"></div>
+    </section>
+
+    <!-- WHY -->
+    <section class="why" id="why">
+      <div class="why__inner">
+        <h2 class="section-title light reveal"><span class="script">Why</span> Millets?</h2>
+        <div class="why__grid">
+          <div class="why__card reveal"><i>🌱</i><h3>Rich in Fibre</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</p></div>
+          <div class="why__card reveal"><i>🩸</i><h3>Low GI</h3><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p></div>
+          <div class="why__card reveal"><i>🌾</i><h3>Gluten Free</h3><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum.</p></div>
+          <div class="why__card reveal"><i>🌍</i><h3>Good for Earth</h3><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Ragi</span>✦<span>Foxtail</span>✦<span>Little Millet</span>✦<span>Kodo</span>✦<span>Barnyard</span>✦<span>Pearl Millet</span>✦<span>Proso</span>✦
+        <span>Ragi</span>✦<span>Foxtail</span>✦<span>Little Millet</span>✦<span>Kodo</span>✦<span>Barnyard</span>✦<span>Pearl Millet</span>✦<span>Proso</span>✦
+      </div>
+    </div>
+
+    <!-- STORY -->
+    <section class="story" id="story">
+      <div class="story__img reveal">
+        <div class="photo photo--story"><span>Photo: our kitchen</span></div>
+        <div class="story__badge"><b>Since</b>2020</div>
+      </div>
+      <div class="story__text">
+        <p class="eyebrow reveal">Our Story</p>
+        <h2 class="reveal">From grandma's kitchen <span class="script">to yours</span></h2>
+        <p class="reveal">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Donec ullamcorper nulla non metus auctor fringilla.</p>
+        <p class="reveal">Vestibulum id ligula porta felis euismod semper. Cras mattis consectetur purus sit amet fermentum. Aenean lacinia bibendum nulla sed consectetur.</p>
+        <ul class="ticks reveal">
+          <li>Stone-ground, small batches</li>
+          <li>No maida, no preservatives</li>
+          <li>Sourced from local farmers</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews" id="reviews">
+      <h2 class="section-title reveal"><span class="script">Loved</span> by Families</h2>
+      <div class="slider" id="slider">
+        <div class="slides">
+          <blockquote class="slide"><p>“Lorem ipsum dolor sit amet — the idli batter is soft every single time. My kids don't even notice it's millet!”</p><cite>Priya R. · Kuala Lumpur</cite></blockquote>
+          <blockquote class="slide"><p>“Consectetur adipiscing elit. The chocolate muesli has replaced our cornflakes for good.”</p><cite>Arun K. · Petaling Jaya</cite></blockquote>
+          <blockquote class="slide"><p>“Sed do eiusmod tempor. Frozen ragi chappathi saves my mornings — ready in two minutes.”</p><cite>Meena S. · Klang</cite></blockquote>
+        </div>
+        <div class="dots" id="dots"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT / NEWSLETTER -->
+    <section class="contact" id="contact">
+      <div class="contact__card reveal">
+        <div>
+          <h2><span class="script">Order</span> Fresh Today</h2>
+          <p>Lorem ipsum dolor sit amet. Call or WhatsApp us to place an order, or join our list for new launches.</p>
+          <a class="phone" href="tel:0166234352">📞 016 623 4352</a>
+        </div>
+        <form class="news" onsubmit="event.preventDefault(); this.classList.add('done');">
+          <input type="email" placeholder="Your email address" required />
+          <button class="btn" type="submit">Subscribe</button>
+          <p class="news__ok">Thank you! 🌾 You're on the list.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <img src="assets/logo.png" alt="Jash Millets Enterprise" class="footer__logo" />
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="#products">Batters</a><a href="#products">Frozen Foods</a><a href="#products">Muesli</a><a href="#products">Millet Chocolates</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#story">Our Story</a><a href="#why">Why Millets</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+      </div>
+      <div>
+        <h4>Reach us</h4>
+        <p>123 Lorem Street,<br />Ipsum City 00000</p>
+        <p>hello@example.com</p>
+        <p>016 623 4352</p>
+      </div>
+    </div>
+    <p class="footer__copy">© <span id="year"></span> Jash Millets Enterprise. All rights reserved.</p>
+  </footer>
+
+  <a class="wa" href="#contact" aria-label="Chat with us">💬</a>
+  <div class="toast" id="toast">Added to cart 🌾</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
